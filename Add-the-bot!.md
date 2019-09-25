@@ -1,0 +1,1 @@
+https://discordapp.com/oauth2/authorize?&client_id=592915130011090955&scope=bot&permissions=68608
